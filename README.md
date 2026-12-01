@@ -1,5 +1,7 @@
 # AR-Exploration
 
+## About this Project
+
 This project is to create a simple AR prototype using Unity and AR Foundation tools.
 
 ### What I did:
