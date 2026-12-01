@@ -1,6 +1,6 @@
 # AR-Exploration
 
-Date: June 2026
+Last Updated Date: June 2026
 
 ## About this Project
 
