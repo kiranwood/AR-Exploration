@@ -1,9 +1,5 @@
 # AR-Exploration
 
-**PG29 Mobile Development 4**
-
-## About the Project
-
 This project is to create a simple AR prototype using Unity and AR Foundation tools.
 
 ### What I did:
