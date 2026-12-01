@@ -1,5 +1,7 @@
 # AR-Exploration
 
+Date: June 2026
+
 ## About this Project
 
 This project is to create a simple AR prototype using Unity and AR Foundation tools.
